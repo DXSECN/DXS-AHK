@@ -6,9 +6,6 @@
 
 global CapsLockState := false
 
-; 当 CapsLock 被按下时，记录按下时间，并启动一个定时器用于后续判断
-*CapsLock:: CapsLockPlusCore()
-
 CapsLockPlusCore() {
     global CapsLockPressTime := A_TickCount
     ; 启动一个定时器，在 150ms 后检查 CapsLock 是否仍然处于按下状态
@@ -34,3 +31,4 @@ CheckCapsLockRelease() {
         SetCapsLockState(CapsLockState)
     }
 }
+    

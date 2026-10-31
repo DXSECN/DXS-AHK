@@ -19,22 +19,22 @@ DPISpeedDecStep := 0.05    ; DPI模式减速线性步长
 DPIDeceleration := 0.60    ; DPI模式减速系数
 DPISpeedDecDelay := 50     ; DPI模式减速延迟（毫秒）
 ; --------- 拖拽模式参数 ----------
-DelayDragSwitch := false   ; 拖拽模式开关
-ClickDelay := 0.20         ; 拖拽模式长按延迟（秒）
+DelayDragSwitch := true   ; 拖拽模式开关
+ClickDelay := 0.50         ; 拖拽模式长按延迟（秒）
 ; --------- 默认键位设置 ----------
 ; 鼠标控制
 FunctionKey := "CapsLock"
 SwitchDPIKey := "LAlt"
-UpKey := "I"
-DownKey := "K"
-LeftKey := "J"
-RightKey := "L"
-LeftMouseClickKey := "Q"
-RightMouseClickKey := "W"
-MiddleMouseClickKey := "A"
-MouseWheelKey := "R"
-MouseBackKey := "O"
-MouseForwardKey := "U"
+UpKey := "Up"
+DownKey := "Down"
+LeftKey := "Left"
+RightKey := "Right"
+LeftMouseClickKey := "RCtrl"
+RightMouseClickKey := "RShift"
+MiddleMouseClickKey := "RAlt"
+MouseWheelKey := "LShift"
+MouseBackKey := "["
+MouseForwardKey := "]"
 ; ----------------------------
 
 ; 全局变量
@@ -269,7 +269,7 @@ RightAction(*) {
     global CapsLockFix := true
 }
 
-; ---------- 鼠标按键（支持拖拽模式，未改动） ----------
+; ---------- 鼠标按键（支持拖拽模式） ----------
 LeftMouseClick(*) {
     global DelayDragSwitch, ClickDelay, MouseButtonState
     if DelayDragSwitch {

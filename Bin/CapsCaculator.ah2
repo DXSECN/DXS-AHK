@@ -1,4 +1,5 @@
 #Requires AutoHotkey v2.0
+#SingleInstance Force
 
 ; ==================== 配置区域 ====================
 ; 保留的小数位数（整数，0 或正整数）
