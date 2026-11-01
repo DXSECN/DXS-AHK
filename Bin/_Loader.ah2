@@ -20,21 +20,11 @@ CapsLock & P::Suspend() ;2026/6/22026/6/2 # CapsLock + P 暂停脚本
 #Include CapsCaculator.ah2 ; # 计算器
 ; ---------------------------------------------------------------------
 ; # 自定义功能加载
-<<<<<<< Updated upstream
 #include ..\Core\FunctionCore.ah2 ; # 自定义函数功能核心
 CapsLock & T::CapsTody() ; # CapsLock + T 显示当前时间
 ; ---------------------------------------------------------------------
 ; # 其他功能组件
 ; # 窗口托盘化
-#include ..\Modules\TrayedWindow.ah2
-CapsLock & \::TrayedWindow() ; # CapsLock + \ 最小化窗口到托盘
-=======
-#Include ..\Core\FunctionCore.ah2 ; # 自定义函数功能核心
-CapsLock & T::CapsTody() ; # 显示当前时间
-; ---------------------------------------------------------------------
-; # 其他功能组件
-; # 窗口托盘化
 #Include ..\Modules\TrayedWindow.ah2
 CapsLock & F4::TrayedWindow() ; # 最小化窗口到托盘
->>>>>>> Stashed changes
 ; ---------------------------------------------------------------------
