@@ -33,8 +33,8 @@ LeftMouseClickKey := "RCtrl"
 RightMouseClickKey := "RShift"
 MiddleMouseClickKey := "RAlt"
 MouseWheelKey := "LShift"
-MouseBackKey := "["
-MouseForwardKey := "]"
+MouseBackKey := "Numpad1"
+MouseForwardKey := "Numpad2"
 ; ----------------------------
 
 ; 全局变量
